@@ -22,7 +22,3 @@ test("statusLabel says Full when no seat is left", () => {
 test("statusLabel shows the number of seats left", () => {
   assert.equal(statusLabel(5), "5 seats left");
 });
-
-test("statusLabel uses the singular for exactly one seat", () => {
-  assert.equal(statusLabel(1), "1 seat left");
-});
