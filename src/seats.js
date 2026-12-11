@@ -12,6 +12,6 @@ export function seatsLeft(capacity, booked) {
 /** The label shown next to a workshop. */
 export function statusLabel(left) {
   if (left === 0) return "Full";
-  if (left === 1) return "1 seat left";
+  if (left === 1) return "1 seats left";
   return `${left} seats left`;
 }
